@@ -125,6 +125,7 @@ Deletion of a task does not survive page refresh.
 
 
 # Holes in testing
-Filters.
-Save feedback.
-Unit tests were not written and performed.
+* Filters.
+* Save feedback.
+* Unit tests were not written and performed.
+* API and Data validation. Playwright does allow calling and using apis, but validating the data returned is another thing.
